@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Всё про шишки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" onclick="show('home')">Главная</a></li>
+                <li><a href="#" onclick="show('list')">Виды</a></li>
+                <li><a href="#" onclick="show('contact')">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div id="home" class="page">
+            <h2>Что такое шишка?</h2>
+            <p>Шишка — это орган хвойных деревьев. Внутри неё созревают семена.</p>
+
+            <h2>Интересные факты</h2>
+            <ul>
+                <li>Самая большая шишка — до 40 см</li>
+                <li>Шишки закрываются в дождь</li>
+                <li>Некоторые шишки не раскрываются годами</li>
+            </ul>
+        </div>
+
+        <div id="list" class="page" style="display:none">
+            <h2>6 видов шишек</h2>
+            <div class="spisok">
+                <div class="punkt">
+                    <h3>Сосна обыкновенная</h3>
+                    <p>Твёрдые шишки 3–7 см.</p>
+                </div>
+                <div class="punkt">
+                    <h3>Ель европейская</h3>
+                    <p>Длинные шишки до 15 см.</p>
+                </div>
+                <div class="punkt">
+                    <h3>Лиственница</h3>
+                    <p>Маленькие шишки 2–4 см.</p>
+                </div>
+                <div class="punkt">
+                    <h3>Пихта сибирская</h3>
+                    <p>Шишки стоят свечкой до 10 см.</p>
+                </div>
+                <div class="punkt">
+                    <h3>Кедр сибирский</h3>
+                    <p>Крупные шишки с орешками.</p>
+                </div>
+                <div class="punkt">
+                    <h3>Кипарис</h3>
+                    <p>Шаровидные шишки 2–3 см.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="secret" class="page" style="display:none">
+            <h2>Секретная шишка</h2>
+            <div class="secret-card">
+                <img src="5203927022202197630.jpg" alt="Секретная шишка" class="secret-img">
+            </div>
+        </div>
+
+        <div id="contact" class="page" style="display:none">
+            <h2>Напишите нам</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Ваше имя">
+                <input type="text" placeholder="Email">
+                <textarea rows="4" placeholder="Сообщение"></textarea>
+                <button type="submit">Отправить</button>
+            </form>
+        </div>
+    </main>
+
+    <button class="secret-btn" onclick="show('secret')">Секретная шишка</button>
+
+    <script>
+        function show(id) {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('list').style.display = 'none';
+            document.getElementById('secret').style.display = 'none';
+            document.getElementById('contact').style.display = 'none';
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
